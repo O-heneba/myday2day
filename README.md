@@ -127,3 +127,13 @@ additional Vercel adapter package is required.
   depend on the project's Auth settings and email provider.
 - A production deployment must be configured with the correct Supabase
   environment variables in Vercel; local `.env` values are not deployed.
+
+
+For Judges test
+**Test Account**
+
+- Application: My-Day2Day
+- Email: myday2day.demo@gmail.com 
+- Password: Myday2day2026
+- Sample list: My Daily Tasks
+- Sample data: 2 completed tasks and 3 open tasks.
